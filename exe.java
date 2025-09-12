@@ -97,6 +97,90 @@
 //     }
 // }
 
+//write an infinite loop using do while condition
+// import java.util.*;
+// public class exe {
+    
+
+//     public static void main(String[] args) {
+//         do{
+
+//         } while(true);
+
+        
+//     }
+// }
+
+
+// write a program to enter the numbers till the users want and at the end it should display the count of positive,negative and zeros entered
+// import java.util.*;
+// public class exe {
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in);
+//         System.out.println("Press 1 to continue and 0 to stop");
+//         int i =sc.nextInt();
+//         int n=sc.nextInt();
+//         while(i==1){
+//             if(n>0){
+//                 System.out.println("positive");;
+//             }
+//             else if(n<0){
+//                 System.out.println("negative");
+//             }
+//             else{
+//                 System.out.println("Zeores");;
+//             }
+//             System.out.println("Press 1 to continue and 0 to stop");
+//              int input =sc.nextInt();
+
+//         }
+//         System.out.println("Positives:");
+//         System.out.println("Negative");
+//         System.out.println("Zeores");
+//     }
+// }
+
+
+//two numbers are entered by the usre x and n.write a function to find the value of one number raised to the power of another i.e.x^n
+// import java.util.*;
+// public class exe {
+
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in);
+//         int x=sc.nextInt();
+//         int n=sc.nextInt();
+//         int result =1;
+//         for(int i=0;i<n;i++){
+
+//         }
+//         System.out.println(result);
+//     }
+// }
+
+// write a function that calculates the Greatest common Divisior of 2 numbers
+// import java.util.*;
+// public class exe {
+
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in){
+//             int n1=sc.nextInt();
+//             int n2=sc.nextInt();
+//             while(n1!=n2){
+//                 if(n1>n2){
+//                     n1=n1-n2;
+//                 }
+//                 else{
+//                     n2=n2-n1;
+//                 }
+//         System.out.println("GCD"+n2);
+
+
+//             }
+            
+//         }
+//     }
+// }
+
 
 
 

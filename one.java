@@ -122,8 +122,6 @@
 // import java.util.Scanner;
 
 // public class one{
-
-//     // Method to return characters from a string manually
 //     public static char[] getCharsManually(String text) {
 //         char[] result = new char[text.length()];
 //         for (int i = 0; i < text.length(); i++) {
@@ -132,7 +130,7 @@
 //         return result;
 //     }
 
-//     // Method to compare two character arrays
+    
 //     public static boolean compareCharArrays(char[] arr1, char[] arr2) {
 //         if (arr1.length != arr2.length) {
 //             return false;
@@ -150,20 +148,18 @@
 //     public static void main(String[] args) {
 //         Scanner scanner = new Scanner(System.in);
 
-//         // Take user input
+    
 //         System.out.print("Enter a string: ");
 //         String input = scanner.next();
-
-//         // Get characters using user-defined method
 //         char[] manualChars = getCharsManually(input);
 
-//         // Get characters using built-in method
+        
 //         char[] builtInChars = input.toCharArray();
 
-//         // Compare both arrays
+        
 //         boolean areEqual = compareCharArrays(manualChars, builtInChars);
 
-//         // Display results
+        
 //         System.out.println("\nCharacters using manual method:");
 //         for (char c : manualChars) {
 //             System.out.print(c + " ");
@@ -178,25 +174,25 @@
 
 //         scanner.close();
 //     }
-// }
 
 
 
-//Write a program to demonstrate NullPointerException. 
+
+//Write a program to demonstrate nullpointer exception 
 // public class one {
 
-//     // Method to generate NullPointerException
+    
 //     public static void generateException() {
 //         String text = null;
-//         // This will throw NullPointerException
+        
 //         System.out.println("Length of text: " + text.length());
 //     }
 
-//     // Method to handle NullPointerException using try-catch
+   
 //     public static void handleException() {
 //         String text = null;
 //         try {
-//             // Attempting to access method on null reference
+            
 //             System.out.println("Length of text: " + text.length());
 //         } catch (NullPointerException e) {
 //             System.out.println("Caught NullPointerException: Cannot call methods on a null object.");
@@ -206,7 +202,7 @@
 //     public static void main(String[] args) {
 //         System.out.println("=== Generating Exception ===");
 //         try {
-//             generateException(); // This will crash unless caught
+//             generateException(); 
 //         } catch (NullPointerException e) {
 //             System.out.println("Exception caught in main: " + e.getMessage());
 //         }
@@ -260,51 +256,6 @@
 // }
 
 
-
-// import java.util.Scanner;
-
-// public class one {
-
-    
-//     public static void generateException(String text) {
-        
-//         System.out.println("Substring: " + text.substring(5, 2));
-//     }
-
-    
-//     public static void handleException(String text) {
-//         try {
-            
-//             System.out.println("Substring: " + text.substring(5, 2));
-//         } catch (IllegalArgumentException e) {
-//             System.out.println("Caught IllegalArgumentException: Start index cannot be greater than end index.");
-//         } catch (RuntimeException e) {
-//             System.out.println("Caught RuntimeException: " + e.getMessage());
-//         }
-//     }
-
-//     public static void main(String[] args) {
-//         Scanner scanner = new Scanner(System.in);
-
-        
-//         System.out.print("Enter a string: ");
-//         String input = scanner.next();
-
-//         System.out.println("\n=== Generating Exception ===");
-//         try {
-//             generateException(input); 
-//         } catch (IllegalArgumentException e) {
-//             System.out.println("Exception caught in main: " + e.getMessage());
-//         }
-
-//         System.out.println("\n=== Handling Exception Gracefully ===");
-//         handleException(input); 
-
-//         scanner.close();
-//     }
-// }
-
-
 //Write a program to demonstrate NumberFormatException
 // import java.util.Scanner;
 
@@ -350,9 +301,17 @@
 //     }
 // }
 
+//write a program to demonstrate NumberFormatException
+// import java.util.*;
+// public class one {
 
-git remote add origin
-https://github.com/anan695/string.git
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in);
+//         int 
+//     }
+
+
+
 
 
 

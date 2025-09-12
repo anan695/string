@@ -142,5 +142,81 @@ Hint => Spring Season is from March 20 to June 20. Write a Method to check for S
 
 /*Write a program to find the sum of n natural numbers using loop
 Hint => Get integer input from the user. Write a Method to find the sum of n natural numbers using loop  */
+// import java.util.*;
+// public class fun {
+//     public static int sum(int n){
+//         int sum=0;
+//         for(int i=1;i<=n;i++){
+//             sum+=i;
+//         }
+//         return sum;
+//     }
+
+
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+
+//         if(n<=0){
+//             System.out.println("please enter a positive number");
+//         }
+//         else{
+//             int result=sum(n);
+//             System.out.println("Sum of first "+n+"natural numbers is: "+result);
+//         }
+
+
+        
+//     }
+// }
+
+/*Write a program to find the smallest and the largest of the 3 numbers.
+Hint => 
+Take user input for 3 numbers
+Write a single method to find the smallest and largest of the three numbers*/
+
+// import java.util.*;
+// public class fun {
+//     public static int[] findSmallestAndLargest(int a,int b,int c){
+//         int smallest=a;
+//         int largest=b;
+//         if(b<smallest)
+//         smallest=b;
+//         if(c<smallest)
+//         smallest=c;
+//         if(b>largest)
+//         largest=b;
+//         if(c>largest)
+//         largest=c;
+//         return new int[]{smallest,largest};
+        
+//     }
+
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in);
+//             int a=sc.nextInt();
+//             int b=sc.nextInt();
+//             int c=sc.nextInt();
+//             int[] result=findSmallestAndLargest(a, b, c);
+//             System.out.println("Smallest=" + result[0]);
+//             System.out.println("Largest="+ result[1]);
+//         }
+// }
+
+
+
+/*Write a program to take 2 numbers and print their quotient and reminder
+Hint => 
+Take user input as integer
+Use division operator (/) for quotient and moduli operator (%) for reminder
+Write Method to find the reminder and the quotient of a number*/
+// import java.util.*; 
+// public class fun {
+
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in);
+        
+//     }
+// }
 
 
