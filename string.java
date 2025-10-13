@@ -5,7 +5,7 @@
 
 // import java.util.Scanner;
 
-// public class one {
+// public class string{
 
     
 //     public static boolean compareUsingCharAt(String str1, String str2) {
@@ -34,17 +34,17 @@
 //         System.out.print("Enter second string: ");
 //         String string2 = scanner.next();
 
-//         // Compare using charAt()
+//       
 //         boolean charAtResult = compareUsingCharAt(string1, string2);
 
-//         // Compare using built-in equals()
+//         
 //         boolean equalsResult = string1.equals(string2);
 
-//         // Display results
+//        
 //         System.out.println("\nComparison using charAt(): " + charAtResult);
 //         System.out.println("Comparison using equals(): " + equalsResult);
 
-//         // Check if both methods give the same result
+//         
 //         if (charAtResult == equalsResult) {
 //             System.out.println(" Both methods returned the same result.");
 //         } else {
@@ -55,13 +55,17 @@
 //     }
 // }
 
+
+
+
+
 //Write a program to create a substring from a String using the charAt() method. Also, use the String built-in method substring() to find the substring of the text. Finally Compare the the two strings and display the results
 
 // import java.util.Scanner;
 
-// public class one{
+// public class string{
 
-//     // Method to create a substring using charAt()
+//     
 //     public static String manualSubstring(String text, int start, int end) {
 //         String result = "";
 //         for (int i = start; i < end; i++) {
@@ -70,7 +74,7 @@
 //         return result;
 //     }
 
-//     // Method to compare two strings using charAt()
+//     
 //     public static boolean compareUsingCharAt(String str1, String str2) {
 //         if (str1.length() != str2.length()) {
 //             return false;
@@ -88,7 +92,7 @@
 //     public static void main(String[] args) {
 //         Scanner scanner = new Scanner(System.in);
 
-//         // Take user input
+//         
 //         System.out.print("Enter the original string: ");
 //         String original = scanner.next();
 
@@ -98,13 +102,13 @@
 //         System.out.print("Enter end index: ");
 //         int end = scanner.nextInt();
 
-//         // Create substring using charAt()
+//         
 //         String manualSub = manualSubstring(original, start, end);
 
-//         // Create substring using built-in method
+//         
 //         String builtInSub = original.substring(start, end);
 
-//         // Compare both substrings
+//         
 //         boolean comparisonResult = compareUsingCharAt(manualSub, builtInSub);
 
 //         // Display results
@@ -117,11 +121,13 @@
 // }
 
 
+
+
 //Write a program to return all the characters in a string using the user-defined method,  compare the result with the String built-in toCharArray() method, and display the result
 
 // import java.util.Scanner;
 
-// public class one{
+// public class string{
 //     public static char[] getCharsManually(String text) {
 //         char[] result = new char[text.length()];
 //         for (int i = 0; i < text.length(); i++) {
@@ -179,7 +185,7 @@
 
 
 //Write a program to demonstrate nullpointer exception 
-// public class one {
+// public class string {
 
     
 //     public static void generateException() {
@@ -216,18 +222,18 @@
 //Write a program to demonstrate StringIndexOutOfBoundsException
 // import java.util.Scanner;
 
-// public class one {
+// public class string{
 
-//     // Method to generate the exception (unsafe)
+//     
 //     public static void generateException(String text) {
 //         // Accessing index beyond the string length
 //         System.out.println("Character at index " + text.length() + ": " + text.charAt(text.length()));
 //     }
 
-//     // Method to handle the exception using try-catch
+//    
 //     public static void handleException(String text) {
 //         try {
-//             // Attempting to access an invalid index
+//            
 //             System.out.println("Character at index " + text.length() + ": " + text.charAt(text.length()));
 //         } catch (StringIndexOutOfBoundsException e) {
 //             System.out.println("Caught StringIndexOutOfBoundsException: Index is out of bounds for the string.");
@@ -237,13 +243,13 @@
 //     public static void main(String[] args) {
 //         Scanner scanner = new Scanner(System.in);
 
-//         // Take user input
+//        
 //         System.out.print("Enter a string: ");
 //         String input = scanner.next();
 
 //         System.out.println("\n=== Generating Exception ===");
 //         try {
-//             generateException(input); // This will crash unless caught
+//             generateException(input); 
 //         } catch (StringIndexOutOfBoundsException e) {
 //             System.out.println("Exception caught in main: " + e.getMessage());
 //         }
@@ -259,16 +265,16 @@
 //Write a program to demonstrate NumberFormatException
 // import java.util.Scanner;
 
-// public class one {
+// public class string{
 
-//     // Method to generate NumberFormatException (unsafe)
+//     
 //     public static void generateException(String text) {
 //         // This will throw NumberFormatException if text is not a valid integer
 //         int number = Integer.parseInt(text);
 //         System.out.println("Parsed number: " + number);
 //     }
 
-//     // Method to handle NumberFormatException using try-catch
+//     
 //     public static void handleException(String text) {
 //         try {
 //             int number = Integer.parseInt(text);
@@ -283,32 +289,24 @@
 //     public static void main(String[] args) {
 //         Scanner scanner = new Scanner(System.in);
 
-//         // Take user input
+//        
 //         System.out.print("Enter a number (or text): ");
 //         String input = scanner.next();
 
 //         System.out.println("\n=== Generating Exception ===");
 //         try {
-//             generateException(input); // Unsafe call
+//             generateException(input); 
 //         } catch (NumberFormatException e) {
 //             System.out.println("Exception caught in main: " + e.getMessage());
 //         }
 
 //         System.out.println("\n=== Handling Exception Gracefully ===");
-//         handleException(input); // Safe call with internal handling
+//         handleException(input); 
 
 //         scanner.close();
 //     }
 // }
 
-//write a program to demonstrate NumberFormatException
-// import java.util.*;
-// public class one {
-
-//     public static void main(String[] args) {
-//         Scanner sc=new Scanner(System.in);
-//         int 
-//     }
 
 
 
